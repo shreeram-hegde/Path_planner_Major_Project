@@ -1,0 +1,9 @@
+OPEN TERMINAL AND TYPE THE FOLLOWING TO INSTALL ALL THE REQUIRED MODULES:
+
+pip install opencv-python
+pip install numpy
+pip install requests
+
+IF YOU ARE USING JUPYTER, THEEN TO INSTALL THEM IN THE JUPYTER TERMINAL JUST ADD '!' ,
+FOR EXAMPLE:
+!pip install numpy
